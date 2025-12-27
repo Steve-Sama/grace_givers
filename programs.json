@@ -1,0 +1,64 @@
+[
+  {
+    "title": "Community Empowerment",
+    "description": "Strengthening local capacity and leadership through structured workshops and mentorship programs.",
+    "key_points": [
+      "Community workshops for skill development",
+      "Local leader mentorship programs",
+      "Building sustainable community initiatives"
+    ],
+    "image": "img3.jpeg"
+  },
+
+
+
+  {
+    "title": "Youth Leadership & Training",
+    "description": "Empowering youth to become active agents of positive change in their communities.",
+    "key_points": [
+      "Leadership camps and seminars",
+      "Entrepreneurship and innovation training",
+      "Volunteer and mentorship opportunities"
+    ],
+    "image": "img5.jpeg"
+  },
+
+
+
+  {
+    "title": "Social Inclusion Initiatives",
+    "description": "Promoting equality and access for all, especially marginalized groups.",
+    "key_points": [
+      "Advocacy for equal rights",
+      "Inclusive community events",
+      "Support programs for vulnerable populations"
+    ],
+    "image": "img4.jpeg"
+  },
+
+
+
+  {
+    "title": "Humanitarian Aid & Support",
+    "description": "Providing essential resources and support to those in urgent need.",
+    "key_points": [
+      "Food and healthcare support",
+      "Emergency relief programs",
+      "Disaster response initiatives"
+    ],
+    "image": "img1.jpeg"
+  },
+
+
+
+  {
+    "title": "Sustainable Development Projects",
+    "description": "Building long-term solutions to improve community resilience and well-being.",
+    "key_points": [
+      "Clean water and sanitation projects",
+      "Education and training programs",
+      "Environmental conservation efforts"
+    ],
+    "image": "img2.jpeg"
+  }
+]

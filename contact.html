@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | GRACE GIVERS</title>
+  <link rel="icon" type="image/png" href="logo1.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="logo">
+        <img src="logo1.png" alt="GRACE GIVERS Logo">
+      </div>
+      <nav class="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="news.html">News</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="page-header" style="background-image: url('contact-hero.png');">
+    <div class="overlay"></div>
+    <div class="container">
+      <h1>Get in Touch with GRACE GIVERS</h1>
+      <p>We'd love to hear from you about our initiatives or how you can get involved.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO & DONATION -->
+  <section class="content-section">
+    <div class="container contact-info-grid">
+
+      <!-- Contact Info -->
+      <div class="contact-card">
+        <h3>Contact Information</h3>
+        <p><strong>Address:</strong> 12 Community Street, Accra, Ghana</p>
+        <p><strong>Phone:</strong> +233 24 567 8901</p>
+        <p><strong>Email:</strong> info@gracegivers.org</p>
+        <p><strong>Working Hours:</strong> Mon - Fri, 9:00 AM - 5:00 PM</p>
+      </div>
+
+      <!-- Donation Info -->
+      <div class="contact-card donation-card">
+        <h3>Support Our Cause</h3>
+        <p><strong>Mobile Money (MOMO):</strong> +233 12 344 5566</p>
+        <p><strong>Reference:</strong> Grace Givers</p>
+        <p><strong>Bank Transfer:</strong> 1238267890</p>
+        <p>Every contribution helps us empower communities and change lives.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="content-section">
+    <div class="container">
+      <h3>Send Us a Message</h3>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- SOCIAL MEDIA LINKS -->
+  <section class="content-section">
+    <div class="container">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/gracegiversngo" target="_blank" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/gracegiversngo" target="_blank" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/company/gracegivers" target="_blank" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <h4>GRACE GIVERS</h4>
+        <p>Compassion-based community empowerment for a more just and hopeful world.</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/gracegiversngo" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com/gracegiversngo" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.linkedin.com/company/gracegivers" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Our Programs</a></li>
+          <li><a href="news.html">News</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 GRACE GIVERS. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    // Simple contact form validation
+    const form = document.getElementById('contact-form');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Thank you for reaching out! We will get back to you soon.');
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>
